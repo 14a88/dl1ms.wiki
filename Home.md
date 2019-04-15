@@ -76,12 +76,4 @@
 
 
 
-<details><summary>НЕ ЛЕЗЬ ДЕБИЛ СУКА ЕБАНЫЙ</summary>
 
-		$GLOBAL_CLEFTER$
-	</aside>
-	<!-- </middle> -->
-</div>
-$GLOBAL_BFOOTER$ </details>
-</body>
-</html>
